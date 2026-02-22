@@ -165,7 +165,7 @@ html, body { margin:0; padding:0; font-family:var(--font-family); font-size:12px
     <?php
       $q = "SELECT value FROM sys_config WHERE name='receiptfootnote' LIMIT 1";
       $r = mysql_query($q);
-      if ($r && mysql_num_rows($r)) { $rw = mysql_fetch_object($r); echo '<div class="footer">'.htmlspecialchars($rw->value).'</div>'; }
+      if ($r && mysql_num_rows($r)) { $rw = mysql_fetch_object($r); echo '<div class="footer" style="font-weight:700; font-size:12px;">'.htmlspecialchars($rw->value).'</div>'; }
     ?>
     <div class="footer">Developer: Gamil Tech - 0721716051</div>
   </div>
